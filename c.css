@@ -202,7 +202,7 @@ footer {
 /* АДАПТИВНІСТЬ */
 @media (max-width: 768px) {
     nav { display: none; }
-    .hero-text h2 { font-size: 18px; }
+    .hero-text h2 { font-size: 15px; }
     .fon{height:160px;}
-    .hero-text-p{font-size: 12px;}
+    .hero-text-p{font-size: 11px;}
 }
